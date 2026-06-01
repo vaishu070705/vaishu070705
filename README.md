@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Akarapu Vaishnavi 👋
 
-<!--
-**vaishu070705/vaishu070705** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Student (AI & ML)
 
-Here are some ideas to get you started:
+💻 Passionate about Web Development, AI, and Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- JavaScript
+- React
+- Machine Learning
+- Database Management Systems
+
+🚀 Projects:
+- Flavors of India
+- Advanced Voting System
+- NLP Review Analyzer
+- Telugu Agriculture Advisor
+
+🛠️ Skills:
+- HTML
+- CSS
+- JavaScript
+- Python
+- React
+- SQLite
+- Git & GitHub
+
+🎯 Goals:
+- Secure an AI/Web Development Internship
+- Build impactful projects
+- Become an AI Generalist
+
+📫 Connect with me:
+- GitHub: github.com/vaishu070705
+
+✨ Fun Fact:
+I enjoy learning new technologies and turning ideas into real projects.
